@@ -646,4 +646,184 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://www.artmosaicfactory.com/pool-tiles/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-10-illuminated-infinity.jpg</image:loc>
+      <image:caption>Illuminated infinity pool</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-07-water-lily-lap-pool.jpg</image:loc>
+      <image:caption>Lap pool with lily motif</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-03-lotus-pool-floor.jpg</image:loc>
+      <image:caption>Lotus pool floor</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-05-coral-reef-floor.jpg</image:loc>
+      <image:caption>Coral reef floor</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-14-freeform-backyard.jpg</image:loc>
+      <image:caption>Freeform pool and terrace</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-13-luxury-spa-medallion.jpg</image:loc>
+      <image:caption>Spa pool medallion</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.artmosaicfactory.com/pool-patterns/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/pp-01-dolphin-wave-strip.jpg</image:loc>
+      <image:caption>Dolphin wave repeat</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/pp-02-flowing-current-spiral.jpg</image:loc>
+      <image:caption>Current spiral</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/pp-09-baroque-lotus-medallion.jpg</image:loc>
+      <image:caption>Baroque lotus medallion</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/pp-11-lotus-vine-border.jpg</image:loc>
+      <image:caption>Lotus vine border</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/pp-17-nautilus-shell-insert.jpg</image:loc>
+      <image:caption>Nautilus shell insert</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/pp-05-scalloped-organic.jpg</image:loc>
+      <image:caption>Scalloped organic</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.artmosaicfactory.com/pool-renovation/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-04-curved-wave-feature.jpg</image:loc>
+      <image:caption>Curved wave wall</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-11-indoor-wave-currents.jpg</image:loc>
+      <image:caption>Indoor wave currents</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-06-indoor-lotus-medallion.jpg</image:loc>
+      <image:caption>Indoor lotus medallion</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-02-water-lily-floor.jpg</image:loc>
+      <image:caption>Water lily floor</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-12-blue-white-floral.jpg</image:loc>
+      <image:caption>Blue and white floral</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-08-lily-pool-floor.jpg</image:loc>
+      <image:caption>Lily floor at the steps</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.artmosaicfactory.com/pool-ideas/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-01-spa-wave-mural.jpg</image:loc>
+      <image:caption>Spa wave mural</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-09-garden-leaf-scroll.jpg</image:loc>
+      <image:caption>Garden leaf scroll</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-13-luxury-spa-medallion.jpg</image:loc>
+      <image:caption>Spa medallion</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool/insitu-10-illuminated-infinity.jpg</image:loc>
+      <image:caption>Illuminated infinity</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool-design/pool-design-05.jpg</image:loc>
+      <image:caption>Patterned waterline</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/pool-design/pool-design-08.jpg</image:loc>
+      <image:caption>Blue and white pool</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.artmosaicfactory.com/handcut-mosaic-backsplash/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/backsplash/bs_02_peacock.jpg</image:loc>
+      <image:caption>Peacock backsplash</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/backsplash/bs_03_lotus.jpg</image:loc>
+      <image:caption>Lotus panel</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/backsplash/bs_06_phoenix.jpg</image:loc>
+      <image:caption>Phoenix backsplash</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/backsplash/bs_07_artnouveau.jpg</image:loc>
+      <image:caption>Art nouveau panel</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/backsplash/bs_09_scaleblue.jpg</image:loc>
+      <image:caption>Scale pattern wall</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/gallery/handcut_06.jpg</image:loc>
+      <image:caption>Cutting tesserae by hand</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.artmosaicfactory.com/art-mosaic-mural/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_01.jpg</image:loc>
+      <image:caption>Byzantine icon in smalti</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_02.jpg</image:loc>
+      <image:caption>Koi dining mural</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_08.jpg</image:loc>
+      <image:caption>Phoenix salon mural</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_33.jpg</image:loc>
+      <image:caption>Equestrian procession</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_34.jpg</image:loc>
+      <image:caption>Abstract forms</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.artmosaicfactory.com/images/gallery/handcut_05.jpg</image:loc>
+      <image:caption>Ocean wave mural</image:caption>
+    </image:image>
+  </url>
 </urlset>
