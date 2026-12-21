@@ -211,6 +211,12 @@ a.gal-card{display:block}
 .page-hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(30px,4.4vw,48px);line-height:1.14;letter-spacing:-.4px;margin-bottom:16px;max-width:900px}
 .page-hero .lede{font-size:clamp(15.5px,1.7vw,18px);color:rgba(255,255,255,.86);max-width:760px}
 .page-hero .hero-ctas{margin-top:28px}
+.page-hero .hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;align-items:center}
+.hero-shot{margin:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 26px 60px rgba(0,0,0,.45);background:#0b1f3a}
+.hero-shot img{display:block;width:100%;height:auto}
+.hero-shot figcaption{font-size:12px;color:rgba(255,255,255,.72);padding:10px 14px;background:rgba(4,12,24,.55);letter-spacing:.02em}
+@media(max-width:880px){.page-hero .hero-grid{grid-template-columns:1fr;gap:26px}}
+
 .prose{max-width:850px}
 .prose h2{font-family:var(--serif);font-size:clamp(24px,3vw,32px);line-height:1.2;color:var(--navy);margin:44px 0 16px}
 .prose h2:first-child{margin-top:0}
