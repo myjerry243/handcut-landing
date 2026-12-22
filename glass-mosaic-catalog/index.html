@@ -264,6 +264,12 @@ a.gal-card{display:block}
 
 <style>
 .cat-hero{padding-bottom:8px}
+.cat-cover{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:44px;align-items:center}
+.cat-cover .hero-copy{min-width:0}
+.cat-cover-shot{margin:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 26px 60px rgba(0,0,0,.45);background:#0b1f3a}
+.cat-cover-shot img{display:block;width:100%;height:auto}
+.cat-cover-shot figcaption{font-size:12px;color:rgba(255,255,255,.74);padding:10px 14px;background:rgba(4,12,24,.55);letter-spacing:.02em;line-height:1.45}
+@media(max-width:880px){.cat-cover{grid-template-columns:1fr;gap:26px}}
 .cat-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
 .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;color:var(--navy);
   font:600 13px/1 var(--font);padding:9px 14px;border-radius:999px;cursor:pointer}
@@ -1367,11 +1373,17 @@ a.gal-card{display:block}
   </div>
 </header>
 <section class="page-hero">
-  <div class="container cat-hero">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="https://www.artmosaicfactory.com/">Home</a><span>/</span><a href="/glass-mosaic/">Glass Mosaic</a><span>/</span><b>Catalogue</b></nav>
-    <h1>Glass Mosaic Catalogue</h1>
-    <p class="lede">166 glass mosaic items from our Foshan factory &mdash; glass tesserae in gloss, matte, iridescent and metallic finishes, mixed with stone, aluminium or ceramic. Each swatch carries its own item code: send us the code and the quantity, and we return a fixed price.</p>
-    <div class="hero-ctas"><a class="btn btn-gold" href="/contact/">Request a Quote by Code</a><a class="btn btn-ghost" href="/glass-mosaic/">Glass Mosaic Guide</a></div>
+  <div class="container cat-hero cat-cover">
+    <div class="hero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="https://www.artmosaicfactory.com/">Home</a><span>/</span><a href="/glass-mosaic/">Glass Mosaic</a><span>/</span><b>Catalogue</b></nav>
+      <h1>Glass Mosaic Catalogue</h1>
+      <p class="lede">166 glass mosaic items from our Foshan factory &mdash; glass tesserae in gloss, matte, iridescent and metallic finishes, mixed with stone, aluminium or ceramic. Each swatch carries its own item code: send us the code and the quantity, and we return a fixed price.</p>
+      <div class="hero-ctas"><a class="btn btn-gold" href="/contact/">Request a Quote by Code</a><a class="btn btn-ghost" href="/glass-mosaic/">Glass Mosaic Guide</a></div>
+    </div>
+    <figure class="cat-cover-shot">
+      <img src="/images/glass-mosaic/catalog-cover.webp" srcset="/images/glass-mosaic/catalog-cover-600.webp 600w, /images/glass-mosaic/catalog-cover.webp 1000w" sizes="(max-width:880px) 92vw, 460px" width="1000" height="1148" alt="Hexagonal silver-white glass mosaic feature wall with brushed pearlescent tesserae and white grout, styled with a white hydrangea in a dark green vase — Art Mosaic Factory" fetchpriority="high" decoding="async">
+      <figcaption>Hexagonal pearl-grey glass mosaic &mdash; brushed pearlescent tesserae with white grout, shown installed. The 166 swatches below are the factory colour range.</figcaption>
+    </figure>
   </div>
 </section>
 
