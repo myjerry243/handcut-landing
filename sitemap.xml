@@ -55,10 +55,6 @@
       <image:caption>Koi Fish Mural</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_03.jpg</image:loc>
-      <image:caption>Blue Floral Bathroom Wall</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_04.jpg</image:loc>
       <image:caption>Floral Bird Roundel</image:caption>
     </image:image>
@@ -125,10 +121,6 @@
     <image:image>
       <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_20.jpg</image:loc>
       <image:caption>Magnolia on Blue</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_21.jpg</image:loc>
-      <image:caption>Roosters &amp; Blossoms</image:caption>
     </image:image>
   </url>
   <url>
@@ -246,10 +238,6 @@
       <image:caption>Koi Fish Mural</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_03.jpg</image:loc>
-      <image:caption>Blue Floral Bathroom Wall</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_04.jpg</image:loc>
       <image:caption>Floral Bird Roundel</image:caption>
     </image:image>
@@ -317,10 +305,6 @@
       <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_20.jpg</image:loc>
       <image:caption>Magnolia on Blue</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_21.jpg</image:loc>
-      <image:caption>Roosters &amp; Blossoms</image:caption>
-    </image:image>
   </url>
   <url>
     <loc>https://www.artmosaicfactory.com/mosaic-murals/byzantine-icon/</loc>
@@ -340,16 +324,6 @@
     <image:image>
       <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_02.jpg</image:loc>
       <image:caption>Koi Fish Mural</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.artmosaicfactory.com/mosaic-murals/blue-floral-bath/</loc>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image>
-      <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_03.jpg</image:loc>
-      <image:caption>Blue Floral Bathroom Wall</image:caption>
     </image:image>
   </url>
   <url>
@@ -520,16 +494,6 @@
     <image:image>
       <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_20.jpg</image:loc>
       <image:caption>Magnolia on Blue</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.artmosaicfactory.com/mosaic-murals/roosters-blossoms/</loc>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image>
-      <image:loc>https://www.artmosaicfactory.com/images/artmurals/am_21.jpg</image:loc>
-      <image:caption>Roosters &amp; Blossoms</image:caption>
     </image:image>
   </url>
   <url>

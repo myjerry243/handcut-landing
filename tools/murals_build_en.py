@@ -17,8 +17,8 @@ MAN = json.load(open(next(p for p in (os.path.join(SITE, "tools", "artmurals-man
 BY_FILE = {m["file"]: m for m in MAN}
 
 # ROOM = mosaic shown inside a decorated interior scene  -> Projects
-ROOM = {"am_02", "am_03", "am_08", "am_09", "am_11", "am_13", "am_14",
-        "am_15", "am_16", "am_17", "am_18", "am_19", "am_20", "am_21"}
+ROOM = {"am_02", "am_08", "am_09", "am_11", "am_13", "am_14",
+        "am_15", "am_16", "am_17", "am_18", "am_19", "am_20"}
 FLAT = {m["slug"] for m in MAN}  # placeholder, replaced below
 FLAT = set()
 for m in MAN:

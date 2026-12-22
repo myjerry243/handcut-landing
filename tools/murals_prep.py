@@ -20,7 +20,7 @@ assert len(files) == 22, len(files)
 PLAN = {
     1:  dict(slug="byzantine-icon",        en="Byzantine Icon Mosaic",          zh="拜占庭圣像马赛克",   desc_en="Gold-ground Byzantine icon mosaic panel"),
     2:  dict(slug="koi-dining",            en="Koi Fish Mural",                 zh="锦鲤壁画",           desc_en="Koi fish mosaic mural behind a dining table"),
-    3:  dict(slug="blue-floral-bath",      en="Blue Floral Bathroom Wall",      zh="蓝色花卉浴室墙",     desc_en="Blue and white floral mosaic bathroom feature wall", crop=(0,0.07,0,0)),
+    3: None,  # dropped from site 2026-12-22 (artwork am_03 removed)
     4:  dict(slug="floral-bird-roundel",   en="Floral Bird Roundel",            zh="圆形花鸟马赛克",     desc_en="Circular mosaic roundel with a bird among blossoms"),
     5:  None,  # AI-generated (Doubao watermark) - dropped
     6:  dict(slug="leopard-peonies",       en="Leopard &amp; Peonies",          zh="花豹与牡丹",         desc_en="Leopard among peonies and jungle foliage"),
@@ -39,7 +39,7 @@ PLAN = {
     19: dict(slug="tropical-landscape",    en="Tropical Landscape Mural",       zh="热带风景壁画",       desc_en="Tropical palm landscape mosaic mural panel"),
     20: dict(slug="white-lily-panel",      en="White Lily Wall Panel",          zh="白色百合艺术墙",     desc_en="Oversized white lily mosaic wall panel"),
     21: dict(slug="magnolia-blue",         en="Magnolia on Blue",               zh="蓝底玉兰",           desc_en="White magnolia blossom arched mosaic on blue"),
-    22: dict(slug="roosters-blossoms",     en="Roosters &amp; Blossoms",        zh="双鸡花枝",           desc_en="Two roosters with red blossom branches"),
+    22: None,  # dropped from site 2026-12-22 (artwork am_22 removed)
 }
 
 LONG_SIDE = 1400

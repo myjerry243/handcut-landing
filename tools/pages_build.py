@@ -752,7 +752,7 @@ PAGES.append(dict(
    "<li><b>Complete room</b> &mdash; a single colour story carried across every wall, with the artwork concentrated on one.</li></ul>",
    '<div class="callout"><p><b>Plan the fittings first.</b> Give us the positions of the shower valve, handset rail, mirror, light fittings and towel rail before we compose the artwork. Reworking a mural around a fitting after it is cut is expensive; setting out around it at design stage costs nothing.</p></div>')
   + gal_section("Bathroom mosaics", "In situ",
-      [AMIMG("blue-floral-bath"), AMIMG("sepia-botanical-bath"),
+      [AMIMG("sepia-botanical-bath"),
        G("handcut_10","Oversized white daisy mosaic feature wall","Oversized daisy wall"),
        G("handcut_04","White blossom with gold core handcut mosaic mural","Blossom with gold core"),
        AMIMG("magnolia-blue"), G("handcut_05","Ocean wave glass mosaic wall mural in blue turquoise and gold","Ocean wave mosaic")])
@@ -766,7 +766,7 @@ PAGES.append(dict(
   ]),
  ),
  schema_extra=[SERVICE_SCHEMA("Mosaic Bathroom Wall Art", "Waterproof handcut mosaic wall art and wet-room feature walls for bathrooms and steam rooms.",
-   DOMAIN + "/mosaic-bathroom-wall/", DOMAIN + "/images/artmurals/am_03.jpg")],
+   DOMAIN + "/mosaic-bathroom-wall/", DOMAIN + "/images/artmurals/am_09.jpg")],
 ))
 
 # ------------------------------------------------------- 8. hotel

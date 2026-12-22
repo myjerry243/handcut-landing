@@ -20,8 +20,6 @@ AM = [  # images/artmurals/<file>
      "Gold-ground Byzantine icon mosaic panel"),
     ("koi-dining", "images/artmurals/am_02.jpg", "Koi Fish Mural",
      "Koi fish mosaic mural behind a dining table"),
-    ("blue-floral-bath", "images/artmurals/am_03.jpg", "Blue Floral Bathroom Wall",
-     "Blue and white floral mosaic bathroom feature wall"),
     ("floral-bird-roundel", "images/artmurals/am_04.jpg", "Floral Bird Roundel",
      "Circular mosaic roundel with a bird among blossoms"),
     ("leopard-peonies", "images/artmurals/am_05.jpg", "Leopard & Peonies",
@@ -56,8 +54,6 @@ AM = [  # images/artmurals/<file>
      "Oversized white lily mosaic wall panel"),
     ("magnolia-blue", "images/artmurals/am_20.jpg", "Magnolia on Blue",
      "White magnolia blossom arched mosaic on blue"),
-    ("roosters-blossoms", "images/artmurals/am_21.jpg", "Roosters & Blossoms",
-     "Two roosters with red blossom branches"),
 ]
 AM_BY_SLUG = {a[0]: a for a in AM}
 

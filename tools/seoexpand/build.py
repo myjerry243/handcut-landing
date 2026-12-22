@@ -86,7 +86,6 @@ GALLERIES = {
     "mosaic-panel": ("Art panels", "Studio work", [
         ("/images/artmurals/am_19.jpg", "White lily mosaic wall panel", "White lily panel"),
         ("/images/artmurals/am_11.jpg", "Arched blossom mosaic panel", "Arched blossom"),
-        ("/images/artmurals/am_21.jpg", "Roosters and blossom mosaic panel", "Roosters and blossom"),
         ("/images/gallery/handcut_04.jpg", "White blossom with a gold core mosaic panel", "Blossom with gold core"),
     ]),
     "3d-mosaic-tile": ("Relief and texture", "Surfaces", [

@@ -234,8 +234,8 @@ PAGES = [
       "up, then use the brightest glass and the gold accents only in the bird and the flower detail, so "
       "the eye goes straight to the subject."]),
   ],
-  images=[GAL[0], GAL[6], GAL[8], GAL[10], GAL[2], GAL[17], GAL[1], AM_BY_SLUG["blue-floral-bath"],
-          AM_BY_SLUG["roosters-blossoms"], AM_BY_SLUG["pomegranate-birds"], AM_BY_SLUG["magnolia-blue"]],
+  images=[GAL[0], GAL[6], GAL[8], GAL[10], GAL[2], GAL[17], GAL[1],
+          AM_BY_SLUG["pomegranate-birds"], AM_BY_SLUG["magnolia-blue"]],
   img_h2="Chinoiserie and blue-and-white murals",
   faqs=COMMON_FAQ,
   related=["handcut-mosaic-murals", "botanical-mosaic-murals", "mosaic-wall-art",
@@ -361,7 +361,7 @@ PAGES = [
   ],
   images=pick("phoenix-grand-salon", "tropical-foliage", "sepia-botanical-bath", "arched-blossom",
               "geometric-floor-hall", "classical-medallion", "zellige-fountain",
-              "curved-tropical-panels", "blue-floral-bath"),
+              "curved-tropical-panels"),
   img_h2="Hospitality and public-space work",
   faqs=COMMON_FAQ + [
     ("Do you offer trade pricing for design practices and contractors?",
@@ -512,7 +512,7 @@ PAGES = [
       "the opening and any liturgical requirements you give us. We will show you the proof before cutting "
       "and can adjust the treatment of a subject to match your tradition."]),
   ],
-  images=pick("byzantine-icon", "sacred-heart", "pomegranate-birds", "roosters-blossoms",
+  images=pick("byzantine-icon", "sacred-heart", "pomegranate-birds",
               "floral-bird-roundel", "portrait-feature-wall"),
   img_h2="Devotional and figurative panels",
   faqs=COMMON_FAQ + [
