@@ -340,6 +340,30 @@ a.gal-card{display:block}
     }
   ]
 }</script>
+<style>
+/* ---- nav: keep desktop links on ONE line — tighter spacing everywhere, menu below 1120px ---- */
+.nav-links{flex-wrap:nowrap;gap:8px}
+.nav-links a{white-space:nowrap;font-size:12.5px}
+.nav-cta{padding:8px 11px}
+.nav-lang{padding:6px 8px!important;font-size:12px!important}
+.brand{flex:0 0 auto}
+.brand-name{font-size:15px;white-space:nowrap}
+@media(max-width:1290px){
+  .nav-links{gap:8px}
+  .nav-links a{font-size:12px}
+  .brand-name{font-size:14px}
+  .brand-name em{font-size:9.5px;letter-spacing:1px}
+}
+@media(max-width:1120px){
+  .nav-links{position:fixed;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:12px 24px 20px;display:none;border-bottom:1px solid rgba(255,255,255,.1)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:14px}
+  .nav-cta{margin-top:12px;text-align:center;padding:10px 20px}
+  .nav-lang{padding:6px 11px!important;font-size:13px!important}
+  .nav-toggle{display:block}
+  .brand-name{font-size:15.5px;white-space:normal}
+}
+</style>
 </head>
 <body>
 
