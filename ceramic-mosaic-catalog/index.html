@@ -264,6 +264,12 @@ a.gal-card{display:block}
 
 <style>
 .cat-hero{padding-bottom:8px}
+.cat-cover{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:44px;align-items:center}
+.cat-cover .hero-copy{min-width:0}
+.cat-cover-shot{margin:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 26px 60px rgba(0,0,0,.45);background:#0b1f3a}
+.cat-cover-shot img{display:block;width:100%;height:auto}
+.cat-cover-shot figcaption{font-size:12.5px;color:rgba(255,255,255,.86);padding:11px 16px;background:rgba(4,12,24,.78);letter-spacing:.01em;line-height:1.5}
+@media(max-width:880px){.cat-cover{grid-template-columns:1fr;gap:26px}}
 .cat-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
 .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;color:var(--navy);
   font:600 13px/1 var(--font);padding:9px 14px;border-radius:999px;cursor:pointer}
@@ -1020,11 +1026,17 @@ a.gal-card{display:block}
   </div>
 </header>
 <section class="page-hero">
-  <div class="container">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="https://www.artmosaicfactory.com/">Home</a><span>/</span><a href="/ceramic-mosaic/">Ceramic Mosaic</a><span>/</span><b>Catalogue</b></nav>
-    <h1>Ceramic Mosaic Catalogue</h1>
-    <p class="lede">108 ceramic mosaic items — 64 new inkjet-look designs plus the 44 original colour-book sheets, in narrow-strip and small-square formats in glazed, matt and metallic finishes. Each sheet carries its own four-digit colour codes: send us the sheet number (Series-xx) or the colour code and the quantity, and we return a fixed price.</p>
-    <div class="hero-ctas"><a class="btn btn-gold" href="/contact/">Request a Quote by Code</a><a class="btn btn-ghost" href="/ceramic-mosaic/">Ceramic Mosaic Guide</a></div>
+  <div class="container cat-hero cat-cover">
+    <div class="hero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="https://www.artmosaicfactory.com/">Home</a><span>/</span><a href="/ceramic-mosaic/">Ceramic Mosaic</a><span>/</span><b>Catalogue</b></nav>
+      <h1>Ceramic Mosaic Catalogue</h1>
+      <p class="lede">108 ceramic mosaic items — 64 new inkjet-look designs plus the 44 original colour-book sheets, in narrow-strip and small-square formats in glazed, matt and metallic finishes. Each sheet carries its own four-digit colour codes: send us the sheet number (Series-xx) or the colour code and the quantity, and we return a fixed price.</p>
+      <div class="hero-ctas"><a class="btn btn-gold" href="/contact/">Request a Quote by Code</a><a class="btn btn-ghost" href="/ceramic-mosaic/">Ceramic Mosaic Guide</a></div>
+    </div>
+    <figure class="cat-cover-shot">
+      <img src="/images/ceramic-mosaic/ceramic-cover.webp" srcset="/images/ceramic-mosaic/ceramic-cover-600.webp 600w, /images/ceramic-mosaic/ceramic-cover.webp 1000w" sizes="(max-width:880px) 92vw, 460px" width="1000" height="1333" alt="Terracotta ceramic mosaic picket tiles with subtle tonal variation forming the backsplash behind a range in a warm dark-wood kitchen — Art Mosaic Factory" fetchpriority="high" decoding="async">
+      <figcaption>Terracotta-toned ceramic mosaic picket tiles with subtle tonal variation, shown as a range backsplash in a dark-wood kitchen. The 108 catalogue sheets below carry the full colour range.</figcaption>
+    </figure>
   </div>
 </section>
 
