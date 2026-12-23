@@ -339,6 +339,20 @@ a.gal-card{display:block}
   .brand-name{font-size:15.5px;white-space:normal}
 }
 </style>
+<style>
+/* ---- home hero film strip (2026-12-23): copy left / 9:16 showreel right ---- */
+.hero .hero-cover{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:44px;align-items:center;width:100%}
+.hero .hero-inner{max-width:680px;padding:120px 0 90px}
+.hero-film{margin:0;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 26px 60px rgba(0,0,0,.5);background:#071426}
+.hero-film video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#071426}
+.hero-film figcaption{font-size:12.5px;color:rgba(255,255,255,.86);padding:11px 16px;background:rgba(4,12,24,.78);letter-spacing:.01em;line-height:1.45}
+@media(max-width:980px){
+  .hero .hero-cover{grid-template-columns:1fr;gap:26px;padding-top:104px;padding-bottom:64px}
+  .hero .hero-inner{padding:0;max-width:none}
+  .hero-film{max-width:340px;margin:0 auto}
+  .hero-scroll{display:none}
+}
+</style>
 </head>
 <body>
 
@@ -372,14 +386,22 @@ a.gal-card{display:block}
 
 <section class="hero" id="top">
   <div class="hero-bg"></div>
-  <div class="hero-inner">
-    <span class="eyebrow">Handcrafted Mosaic Art</span>
-    <h1>Mosaic Art,<br>Cut &amp; Set <em>by Hand</em></h1>
-    <p>Custom mosaic wall art, handcrafted to order. Every tessera of your bespoke handcut mosaic mural is cut and placed by master craftsmen — send a photo, painting or logo, and we turn it into a one-of-a-kind mosaic art installation for your wall.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-gold" href="#gallery">View Gallery ↓</a>
-      <a class="btn btn-ghost" href="#quote">Commission a Mural</a>
+  <div class="container hero-cover">
+    <div class="hero-inner">
+      <span class="eyebrow">Handcrafted Mosaic Art</span>
+      <h1>Mosaic Art,<br>Cut &amp; Set <em>by Hand</em></h1>
+      <p>Custom mosaic wall art, handcrafted to order. Every tessera of your bespoke handcut mosaic mural is cut and placed by master craftsmen — send a photo, painting or logo, and we turn it into a one-of-a-kind mosaic art installation for your wall.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#gallery">View Gallery ↓</a>
+        <a class="btn btn-ghost" href="#quote">Commission a Mural</a>
+      </div>
     </div>
+    <figure class="hero-film">
+      <video autoplay muted loop playsinline controls preload="metadata" poster="/videos/home-showcase.jpg" width="720" height="1280" aria-label="Showreel: mosaic feature walls, pool mosaics, bathrooms and kitchens made by Art Mosaic Factory">
+        <source src="/videos/home-showcase.mp4" type="video/mp4">
+      </video>
+      <figcaption>35-second showreel — mosaic feature walls, pool floors, bathrooms and kitchens. Tap to play with sound.</figcaption>
+    </figure>
   </div>
   <div class="hero-scroll">Scroll</div>
 </section>
