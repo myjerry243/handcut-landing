@@ -307,6 +307,18 @@ a.gal-card{display:block}
   .brand-name{font-size:15.5px;white-space:normal}
 }
 </style>
+<style>
+/* ---- gallery hero film (2026-12-23): copy left / 9:16 showreel right ---- */
+.page-hero .gallery-cover{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:44px;align-items:center}
+.gallery-cover .hero-copy{min-width:0}
+.gallery-film{margin:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 26px 60px rgba(0,0,0,.45);background:#071426}
+.gallery-film video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#071426}
+.gallery-film figcaption{font-size:12.5px;color:rgba(255,255,255,.86);padding:11px 16px;background:rgba(4,12,24,.78);letter-spacing:.01em;line-height:1.45}
+@media(max-width:880px){
+  .page-hero .gallery-cover{grid-template-columns:1fr;gap:26px}
+  .gallery-film{max-width:340px;margin:0 auto}
+}
+</style>
 </head>
 <body>
 
@@ -336,12 +348,34 @@ a.gal-card{display:block}
 </header>
 
 <section class="page-hero">
-  <div class="container">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="https://www.artmosaicfactory.com/">Home</a><span>/</span><b>Mosaic Gallery</b></nav>
-    <h1>Mosaic Gallery</h1>
-    <p class="lede">Every piece here was cut and set by hand in our Foshan workshop. Click any image to see the design, the materials and how it can be adapted to your wall.</p>
-    <div class="hero-ctas"><a class="btn btn-gold" href="#quote">Request a Quote</a><a class="btn btn-ghost" href="/gallery/">See the Gallery</a></div>
+  <div class="container gallery-cover">
+    <div class="hero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="https://www.artmosaicfactory.com/">Home</a><span>/</span><b>Mosaic Gallery</b></nav>
+      <h1>Mosaic Gallery</h1>
+      <p class="lede">Every piece here was cut and set by hand in our Foshan workshop. Click any image to see the design, the materials and how it can be adapted to your wall.</p>
+      <div class="hero-ctas"><a class="btn btn-gold" href="#quote">Request a Quote</a><a class="btn btn-ghost" href="/gallery/">See the Gallery</a></div>
+    </div>
+    <figure class="gallery-film">
+      <video autoplay muted loop playsinline controls preload="metadata" poster="/videos/mosaic-showreel.jpg" width="720" height="1280" aria-label="35-second showreel: mosaic feature walls, pool floors, bathrooms and kitchens made by Art Mosaic Factory">
+        <source src="/videos/mosaic-showreel.mp4" type="video/mp4">
+      </video>
+      <figcaption>The full 35-second showreel — feature walls, pool floors, bathrooms and kitchens. Tap for sound.</figcaption>
+    </figure>
   </div>
+  <script>
+  /* showreel: nudge autoplay if the browser deferred it — never fights a manual pause */
+  (function(){
+    var v=document.querySelector('.gallery-film video'); if(!v) return;
+    var userPaused=false;
+    v.addEventListener('play',function(){userPaused=false;});
+    v.addEventListener('pause',function(){if(!v.ended)userPaused=true;});
+    function kick(){ if(v.paused && !userPaused){ v.play().catch(function(){}); } }
+    v.addEventListener('canplay',kick,{once:true});
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting) kick(); });},{threshold:0.25}).observe(v);
+    }
+  })();
+  </script>
 </section>
 
 <section class="section"><div class="container prose">

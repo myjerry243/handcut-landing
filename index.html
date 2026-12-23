@@ -339,27 +339,6 @@ a.gal-card{display:block}
   .brand-name{font-size:15.5px;white-space:normal}
 }
 </style>
-<style>
-/* ---- home showreel band (2026-12-23): 9:16 film left / copy right ---- */
-.showreel{background:var(--bg);border-top:1px solid rgba(11,31,58,.06);border-bottom:1px solid rgba(11,31,58,.06)}
-.showreel-grid{display:grid;grid-template-columns:360px minmax(0,1fr);gap:56px;align-items:center}
-.showreel-media{margin:0;border-radius:18px;overflow:hidden;border:1px solid rgba(11,31,58,.12);box-shadow:0 22px 48px rgba(11,31,58,.18);background:#071426}
-.showreel-media video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#071426}
-.showreel-media figcaption{font-size:12.5px;color:rgba(255,255,255,.88);padding:11px 16px;background:rgba(7,20,38,.88);letter-spacing:.01em;line-height:1.45}
-.showreel-copy{min-width:0}
-.showreel-copy h2{margin-bottom:18px}
-.showreel-copy>p{font-size:17px;color:#33415c;max-width:560px;margin-bottom:26px}
-.showreel-list{list-style:none;display:grid;gap:12px;margin:0 0 30px}
-.showreel-list li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#2a3852}
-.showreel-list li::before{content:"";flex:0 0 9px;width:9px;height:9px;margin-top:7px;border-radius:50%;background:var(--gold)}
-.showreel-ctas{display:flex;gap:14px;flex-wrap:wrap}
-.showreel-ctas .btn-ghost{border-color:rgba(11,31,58,.35);color:var(--navy)}
-.showreel-ctas .btn-ghost:hover{background:rgba(11,31,58,.06);border-color:var(--navy)}
-@media(max-width:900px){
-  .showreel-grid{grid-template-columns:1fr;gap:28px}
-  .showreel-media{max-width:340px;margin:0 auto}
-}
-</style>
 </head>
 <body>
 
@@ -414,46 +393,6 @@ a.gal-card{display:block}
       <div class="stat"><b>30+</b><span>Countries Delivered</span></div>
     </div>
   </div>
-</section>
-
-<section class="section showreel" id="showreel">
-  <div class="container showreel-grid">
-    <figure class="showreel-media">
-      <video autoplay muted loop playsinline controls preload="metadata" poster="/videos/home-showcase.jpg" width="720" height="1280" aria-label="35-second showreel: mosaic feature walls, pool floors, bathrooms and kitchens made by Art Mosaic Factory">
-        <source src="/videos/home-showcase.mp4" type="video/mp4">
-      </video>
-      <figcaption>The full 35-second showreel — feature walls, pool floors, bathrooms and kitchens. Tap for sound.</figcaption>
-    </figure>
-    <div class="showreel-copy">
-      <div class="kicker">Showreel</div>
-      <h2>Mosaic, In 35 Seconds</h2>
-      <p>What our tesserae do in a finished room — from full-height handcut feature walls to pool floors and wet areas. Watch the film, then send us the wall you have in mind.</p>
-      <ul class="showreel-list">
-        <li>Handcut mosaic feature walls and murals, made to your wall size</li>
-        <li>Pool floors, waterline bands, spas and hammams in pool-grade glass</li>
-        <li>Bathrooms, kitchens and backsplashes — glass, ceramic, marble and stone</li>
-        <li>Free proof and a fixed written quotation, normally within 24 hours</li>
-      </ul>
-      <div class="showreel-ctas">
-        <a class="btn btn-gold" href="#quote">Commission a Mural</a>
-        <a class="btn btn-ghost" href="#gallery">See the collection →</a>
-      </div>
-    </div>
-  </div>
-  <script>
-  /* showreel: nudge autoplay if the browser deferred it (offscreen / buffering) — never fights a manual pause */
-  (function(){
-    var v=document.querySelector('.showreel-media video'); if(!v) return;
-    var userPaused=false;
-    v.addEventListener('play',function(){userPaused=false;});
-    v.addEventListener('pause',function(){if(!v.ended)userPaused=true;});
-    function kick(){ if(v.paused && !userPaused){ v.play().catch(function(){}); } }
-    v.addEventListener('canplay',kick,{once:true});
-    if('IntersectionObserver' in window){
-      new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting) kick(); });},{threshold:0.25}).observe(v);
-    }
-  })();
-  </script>
 </section>
 
 <section class="section gallery" id="gallery">
