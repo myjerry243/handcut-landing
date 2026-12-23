@@ -440,6 +440,20 @@ a.gal-card{display:block}
       </div>
     </div>
   </div>
+  <script>
+  /* showreel: nudge autoplay if the browser deferred it (offscreen / buffering) — never fights a manual pause */
+  (function(){
+    var v=document.querySelector('.showreel-media video'); if(!v) return;
+    var userPaused=false;
+    v.addEventListener('play',function(){userPaused=false;});
+    v.addEventListener('pause',function(){if(!v.ended)userPaused=true;});
+    function kick(){ if(v.paused && !userPaused){ v.play().catch(function(){}); } }
+    v.addEventListener('canplay',kick,{once:true});
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting) kick(); });},{threshold:0.25}).observe(v);
+    }
+  })();
+  </script>
 </section>
 
 <section class="section gallery" id="gallery">
