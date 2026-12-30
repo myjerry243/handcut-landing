@@ -64,15 +64,20 @@ POOL_LINKS = [
 
 
 def zh_slugs():
-    return {d for d in os.listdir(ZH_DIR)
-            if os.path.isdir(os.path.join(ZH_DIR, d)) and
-            os.path.exists(os.path.join(ZH_DIR, d, "index.html"))}
+    """All slugs that already have a Chinese page (top level and one level deep)."""
+    out = set()
+    for root, dirs, files in os.walk(ZH_DIR):
+        if "index.html" in files:
+            rel = os.path.relpath(root, ZH_DIR).replace("\\", "/")
+            if rel != ".":
+                out.add(rel)
+    return out
 
 
 def zh_href(href):
-    m = re.match(r"^/([a-z0-9\-]+)/$", href)
-    if m and m.group(1) in zh_slugs():
-        return "/zh/" + m.group(1) + "/"
+    m = re.match(r"^/((?:[a-z0-9\-]+/)+)$", href)
+    if m and m.group(1).rstrip("/") in zh_slugs():
+        return "/zh/" + m.group(1)
     return href
 
 

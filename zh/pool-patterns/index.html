@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="p:domain_verify" content="3cd956f6efb1a4d6f01a5479ce662f10"/>
+<title>泳池马赛克图案 — 重复单元、边框与池底排布</title>
+<meta name="description" content="来自我们自有图库的泳池马赛克图案：波浪重复、卷草边框、贝壳嵌饰、圆形拼花与几何铺面。均为实际切割设计，可按你的泳池缩放，并附排布计算说明。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.artmosaicfactory.com/zh/pool-patterns/">
+<link rel="alternate" hreflang="en" href="https://www.artmosaicfactory.com/zh/pool-patterns/">
+<link rel="alternate" hreflang="zh-CN" href="https://www.artmosaicfactory.com/zh/pool-patterns/">
+<link rel="alternate" hreflang="x-default" href="https://www.artmosaicfactory.com/zh/pool-patterns/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Art Mosaic Factory">
+<meta property="og:title" content="泳池马赛克图案 — 重复单元、边框与池底排布">
+<meta property="og:description" content="来自我们自有图库的泳池马赛克图案：波浪重复、卷草边框、贝壳嵌饰、圆形拼花与几何铺面。均为实际切割设计，可按你的泳池缩放，并附排布计算说明。">
+<meta property="og:url" content="https://www.artmosaicfactory.com/zh/pool-patterns/">
+<meta property="og:image" content="https://www.artmosaicfactory.com/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="泳池马赛克图案 — 重复单元、边框与池底排布">
+<meta name="twitter:description" content="来自我们自有图库的泳池马赛克图案：波浪重复、卷草边框、贝壳嵌饰、圆形拼花与几何铺面。均为实际切割设计，可按你的泳池缩放，并附排布计算说明。">
+<meta name="twitter:image" content="https://www.artmosaicfactory.com/images/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d1b2a'/%3E%3Cpath d='M4 4h8v8H4zM12 4h8v8h-8zM20 4h8v8h-8zM4 12h8v8H4zM12 12h8v8h-8zM20 12h8v8h-8zM4 20h8v8H4zM12 20h8v8h-8zM20 20h8v8h-8z' fill='%23c9a227'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b1f3a; --navy-2:#0e2a4f; --navy-3:#12345f;
+  --gold:#c9a227; --gold-2:#e3c568;
+  --aqua:#3ec6d8; --sky:#7fd8e8;
+  --ink:#1a2332; --muted:#5c6b7e; --line:#e3e9f0;
+  --bg:#f7f9fc; --white:#ffffff;
+  --radius:14px; --shadow:0 10px 30px rgba(11,31,58,.10);
+  --font:'Inter',system-ui,-apple-system,sans-serif;
+  --serif:'Playfair Display',Georgia,serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+
+.nav{position:fixed;inset:0 0 auto;z-index:100;background:rgba(11,31,58,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}
+.brand-mark{width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,var(--gold),#8a6d1a);display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px;padding:5px}
+.brand-mark i{background:rgba(255,255,255,.9);border-radius:1px}
+.brand-name{font-weight:800;font-size:17px;letter-spacing:.3px}
+.brand-name em{display:block;font-style:normal;font-size:10.5px;font-weight:500;color:var(--sky);letter-spacing:1.2px;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a{color:rgba(255,255,255,.82);font-size:14px;font-weight:500;transition:.2s}
+.nav-links a:hover{color:var(--gold-2)}
+.nav-cta{background:var(--gold);color:var(--navy)!important;font-weight:700;padding:10px 20px;border-radius:8px}
+.nav-cta:hover{background:var(--gold-2);color:var(--navy)!important}
+.nav-toggle{display:none;background:none;border:none;color:#fff;font-size:24px;cursor:pointer}
+
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('images/hero.jpg') center/cover no-repeat;background-image:image-set(url('images/webp/hero-900.webp') 1x,url('images/webp/hero-1600.webp') 2x);background-image:image-set(url('images/webp/hero-900.avif') type('image/avif') 1x,url('images/webp/hero-900.webp') 1x,url('images/webp/hero-1600.webp') 2x)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(7,20,40,.85) 0%,rgba(7,20,40,.5) 50%,rgba(7,20,40,.1) 100%)}
+.hero-inner{position:relative;z-index:2;max-width:680px;padding:120px 24px 90px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold-2);margin-bottom:22px}
+.eyebrow::before{content:"";width:38px;height:2px;background:var(--gold)}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(40px,6vw,66px);line-height:1.08;margin-bottom:22px;letter-spacing:-.5px}
+.hero h1 em{font-style:italic;color:var(--gold-2)}
+.hero p{font-size:clamp(16px,2vw,19px);color:rgba(255,255,255,.88);max-width:570px;margin-bottom:36px}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:15px;padding:15px 30px;border-radius:10px;transition:.2s;cursor:pointer}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#b18b1d);color:#0b1f3a;box-shadow:0 8px 24px rgba(201,162,39,.35)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(201,162,39,.5)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.hero-scroll{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.7);font-size:12px;letter-spacing:2px;text-transform:uppercase;animation:bob 2.2s infinite}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+
+.stats{background:var(--navy);border-bottom:1px solid rgba(255,255,255,.08)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:34px 20px;text-align:center;border-right:1px solid rgba(255,255,255,.08)}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-size:34px;font-weight:800;color:var(--gold-2);line-height:1}
+.stat span{display:block;margin-top:10px;font-size:13px;color:rgba(255,255,255,.72)}
+
+.section{padding:96px 0}
+.section-head{max-width:740px;margin:0 auto 52px;text-align:center}
+.kicker{font-size:12px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.section-head h2{font-family:var(--serif);font-size:clamp(30px,4vw,42px);line-height:1.15;color:var(--navy);margin-bottom:16px}
+.section-head p{color:var(--muted);font-size:16.5px}
+
+.gallery{background:var(--bg)}
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gal-card{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;cursor:pointer;box-shadow:var(--shadow);background:var(--navy)}
+.gal-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gal-card:hover img{transform:scale(1.06)}
+.gal-card figcaption{position:absolute;inset:auto 0 0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(7,20,40,.78));color:#fff;font-size:12.5px;font-weight:600;opacity:0;transition:.3s}
+.gal-card:hover figcaption{opacity:1}
+.gal-note{text-align:center;margin-top:26px;font-size:14px;color:var(--muted)}
+.gal-note b{color:var(--navy)}
+
+.craft{background:#fff}
+.craft-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.craft-card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;transition:.25s}
+.craft-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.craft-card .ico{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#8a6d1a);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:18px}
+.craft-card h3{font-size:17px;font-weight:700;color:var(--navy);margin-bottom:8px}
+.craft-card p{font-size:14px;color:var(--muted)}
+
+.projects{background:var(--bg)}
+.proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.proj-card{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;box-shadow:var(--shadow)}
+.proj-card img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+.proj-card:hover img{transform:scale(1.05)}
+.proj-card figcaption{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:30px 22px 18px;background:linear-gradient(transparent 30%,rgba(7,20,40,.78));color:#fff;opacity:0;transition:.3s}
+.proj-card:hover figcaption{opacity:1}
+.proj-card figcaption b{font-size:16px}
+.proj-card figcaption span{font-size:12.5px;color:rgba(255,255,255,.8)}
+
+.process{background:#fff}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
+.step{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:34px 24px 26px}
+.step::before{counter-increment:step;content:"0" counter(step);position:absolute;top:18px;right:20px;font-family:var(--serif);font-size:34px;font-weight:700;color:var(--gold);opacity:.35}
+.step .ico{font-size:26px;margin-bottom:14px}
+.step h3{font-size:16px;font-weight:700;color:var(--navy);margin-bottom:8px}
+.step p{font-size:13.5px;color:var(--muted)}
+
+.cta{position:relative;overflow:hidden;color:#fff}
+.cta-bg{position:absolute;inset:0;background:url('images/backsplash/bs_02_peacock.jpg') center/cover no-repeat}
+.cta::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,20,40,.88),rgba(7,20,40,.62))}
+.cta-inner{position:relative;z-index:2;text-align:center;padding:100px 24px}
+.cta h2{font-family:var(--serif);font-size:clamp(30px,4vw,44px);margin-bottom:16px}
+.cta p{max-width:620px;margin:0 auto 36px;color:rgba(255,255,255,.85);font-size:16.5px}
+.quote-form{max-width:680px;margin:0 auto;text-align:left;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:30px;backdrop-filter:blur(6px)}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.quote-form input,.quote-form textarea{width:100%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:13px 15px;color:#fff;font-family:var(--font);font-size:14.5px;outline:none;transition:.2s}
+.quote-form input::placeholder,.quote-form textarea::placeholder{color:rgba(255,255,255,.55)}
+.quote-form input:focus,.quote-form textarea:focus{border-color:var(--gold-2);background:rgba(255,255,255,.16)}
+.quote-form textarea{resize:vertical;margin-bottom:16px}
+.f-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.f-note{margin-top:14px;font-size:12.5px;color:rgba(255,255,255,.6);text-align:center}
+.f-ok{margin-top:14px;padding:12px;border-radius:10px;background:rgba(37,211,102,.15);border:1px solid rgba(37,211,102,.4);color:#7df0ab;font-size:13.5px;display:none}
+.f-err{margin-top:14px;padding:12px;border-radius:10px;background:rgba(255,90,90,.12);border:1px solid rgba(255,90,90,.4);color:#ffb3b3;font-size:13.5px;display:none}
+.btn-wa{background:#25d366;color:#0b1f3a!important;font-weight:700;border:none}
+.btn-wa:hover{background:#2ee06f;transform:translateY(-2px)}
+@media(max-width:640px){.f-row{grid-template-columns:1fr}}
+
+.footer{background:#081527;color:rgba(255,255,255,.7);padding:60px 0 30px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;padding-bottom:36px}
+.footer h4{color:#fff;font-size:15px;margin-bottom:16px}
+.footer p,.footer li{font-size:13.5px;line-height:1.9}
+.footer ul{list-style:none}
+.footer a:hover{color:var(--gold-2)}
+.footer .brand-name{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;font-size:12.5px;text-align:center;color:rgba(255,255,255,.45)}
+
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(4,12,24,.93);display:none;align-items:center;justify-content:center;padding:40px;cursor:zoom-out}
+.lightbox.open{display:flex}
+.lightbox img{max-width:92vw;max-height:86vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+
+.makingof{background:linear-gradient(160deg,#0b1f3a 0%,#0e2a4f 60%,#12345f 100%);position:relative;overflow:hidden}
+.makingof::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 420px at 85% 0%,rgba(201,162,39,.10),transparent 60%)}
+.makingof .container{position:relative;z-index:2}
+.makingof .section-head h2{color:#fff}
+.makingof .section-head p{color:rgba(255,255,255,.75)}
+.mo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.mo-card{margin:0;display:flex;flex-direction:column}
+.mo-video{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:#000;box-shadow:0 16px 44px rgba(0,0,0,.38);aspect-ratio:9/16}
+.mo-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.mo-card figcaption{padding:14px 4px 0}
+.mo-card figcaption b{display:block;font-size:15px;font-weight:700;color:var(--gold-2);letter-spacing:.3px;margin-bottom:5px}
+.mo-card figcaption span{font-size:13.5px;color:rgba(255,255,255,.72);line-height:1.6}
+.mo-note{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:34px;color:rgba(255,255,255,.65);font-size:14px;text-align:center}
+.mo-note b{color:var(--gold-2)}
+
+@media(max-width:960px){
+  .gal-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .stat{border-bottom:1px solid rgba(255,255,255,.08)}
+  .craft-grid,.steps{grid-template-columns:repeat(2,1fr)}
+  .proj-grid{grid-template-columns:1fr}
+  .mo-grid{grid-template-columns:1fr}
+  .mo-card{max-width:430px;margin:0 auto;width:100%}
+}
+@media(max-width:640px){
+  .nav-links{position:fixed;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:12px 24px 20px;display:none;border-bottom:1px solid rgba(255,255,255,.1)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+  .nav-cta{margin-top:12px;text-align:center}
+  .nav-toggle{display:block}
+  .gal-grid,.craft-grid,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-inner{padding-top:110px}
+}
+.artmurals{background:#fff;border-top:1px solid var(--line)}
+.nav-lang{border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:6px 11px!important;font-size:13px!important}
+/* --- subpage components --- */
+a.gal-card{display:block}
+.hero-bg{background:url('/images/hero.jpg') center/cover no-repeat;
+  background-image:image-set(url('/images/webp/hero-900.webp') 1x,url('/images/webp/hero-1600.webp') 2x);
+  background-image:image-set(url('/images/webp/hero-900.avif') type('image/avif') 1x,url('/images/webp/hero-900.webp') 1x,url('/images/webp/hero-1600.webp') 2x)}
+.cta-bg{background:url('/images/backsplash/bs_02_peacock.jpg') center/cover no-repeat}
+.page-hero{position:relative;background:linear-gradient(150deg,#0b1f3a 0%,#0e2a4f 55%,#12345f 100%);color:#fff;padding:132px 0 58px}
+.page-hero::after{content:"";position:absolute;inset:0;background:radial-gradient(760px 340px at 88% 0%,rgba(201,162,39,.13),transparent 62%);pointer-events:none}
+.page-hero .container{position:relative;z-index:2}
+.crumbs{font-size:12.5px;letter-spacing:.4px;color:rgba(255,255,255,.62);margin-bottom:16px}
+.crumbs a{color:rgba(255,255,255,.62)}
+.crumbs a:hover{color:var(--gold-2)}
+.crumbs span{margin:0 8px;opacity:.5}
+.page-hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(30px,4.4vw,48px);line-height:1.14;letter-spacing:-.4px;margin-bottom:16px;max-width:900px}
+.page-hero .lede{font-size:clamp(15.5px,1.7vw,18px);color:rgba(255,255,255,.86);max-width:760px}
+.page-hero .hero-ctas{margin-top:28px}
+.prose{max-width:850px}
+.prose h2{font-family:var(--serif);font-size:clamp(24px,3vw,32px);line-height:1.2;color:var(--navy);margin:44px 0 16px}
+.prose h2:first-child{margin-top:0}
+.prose h3{font-size:18px;font-weight:700;color:var(--navy);margin:28px 0 10px}
+.prose p{color:#33415a;font-size:16px;margin-bottom:16px}
+.prose ul,.prose ol{margin:0 0 20px 22px}
+.prose li{color:#33415a;font-size:15.5px;margin-bottom:9px}
+.prose a{color:#8a6d1a;font-weight:600;border-bottom:1px solid rgba(201,162,39,.45)}
+.prose a:hover{border-bottom-color:var(--gold)}
+.prose .callout{background:var(--bg);border-left:3px solid var(--gold);border-radius:0 12px 12px 0;padding:20px 24px;margin:26px 0}
+.prose .callout p:last-child{margin-bottom:0}
+.prose table{width:100%;border-collapse:collapse;font-size:14.5px;margin:8px 0 24px}
+.prose th,.prose td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.prose th{background:var(--bg);color:var(--navy);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.6px}
+.prose td:first-child{font-weight:600;color:var(--navy);white-space:nowrap}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.split.rev .split-media{order:2}
+.split-media img{width:100%;border-radius:var(--radius);box-shadow:var(--shadow)}
+.split-media figcaption{font-size:13px;color:var(--muted);margin-top:10px}
+.faq-list{max-width:850px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin-bottom:14px}
+.faq-item h3{font-size:16.5px;font-weight:700;color:var(--navy);margin-bottom:9px}
+.faq-item p{color:#41506b;font-size:15px;margin:0}
+.rel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rel-card{display:block;border-radius:var(--radius);overflow:hidden;background:var(--navy);box-shadow:var(--shadow);aspect-ratio:4/5;position:relative}
+.rel-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.rel-card:hover img{transform:scale(1.06)}
+.rel-card figcaption{position:absolute;inset:auto 0 0;padding:30px 13px 12px;background:linear-gradient(transparent,rgba(7,20,40,.82));color:#fff;font-size:12.5px;font-weight:600}
+.rel-links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rel-links a{display:block;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px 20px;font-weight:600;color:var(--navy);font-size:15px;transition:.2s}
+.rel-links a:hover{border-color:var(--gold);transform:translateY(-2px)}
+.rel-links span{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:5px}
+.footer-grid-4{grid-template-columns:1.7fr 1fr 1fr 1fr}
+@media(max-width:960px){
+  .split{grid-template-columns:1fr;gap:26px}
+  .split.rev .split-media{order:0}
+  .rel-grid{grid-template-columns:repeat(2,1fr)}
+  .rel-links{grid-template-columns:1fr}
+  .footer-grid-4{grid-template-columns:1fr 1fr}
+  .page-hero{padding:112px 0 46px}
+}
+@media(max-width:640px){
+  .footer-grid-4{grid-template-columns:1fr}
+  .prose table{font-size:13px}
+  .prose th,.prose td{padding:9px 8px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://www.artmosaicfactory.com/zh/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "泳池图案",
+      "item": "https://www.artmosaicfactory.com/zh/pool-patterns/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "泳池马赛克拼花图案",
+  "description": "泳池马赛克重复图案、水位线饰带、边饰、圆形拼花及单幅构图，按您的泳池尺寸裁切。",
+  "serviceType": "手工镶嵌马赛克砖与壁画生产",
+  "url": "https://www.artmosaicfactory.com/zh/pool-patterns/",
+  "image": "https://www.artmosaicfactory.com/images/pool/pp-02-flowing-current-spiral.jpg",
+  "provider": {
+    "@type": "Organization",
+    "@id": "https://www.artmosaicfactory.com/zh/#organization",
+    "name": "Art Mosaic Factory"
+  },
+  "areaServed": {
+    "@type": "Place",
+    "name": "全球"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "可以按我在照片里看到的泳池图案来定制吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "通常可以。请发送照片，并告知需要覆盖的面积尺寸。我们会按你的尺寸重绘，并在切割前发送带比例的打样图供确认。拍摄角度不佳的照片需要校正比例，这一步由我们在重绘时一并完成。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "最受欢迎的泳池马赛克图案是什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "白色或浅蓝色的循环大面，配对比色水位线饰带，深水区再加一个视觉焦点图案。它受欢迎是因为价格适中、能让泳池显得更开阔，而且不会过时。海浪循环纹以及莲花或贝壳嵌片，是我们做得最多的两种图案。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "循环泳池图案的接缝怎么隐藏？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在自然断点处衔接图案，而不是随意取点 - 海浪的波峰、卷纹的中心、花朵的对称轴 - 同时让循环单元为整数张贴片。如果泳池长度不是整倍数，余量就放到周边，由饰带盖住。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "泳池图案也能用在立面上，而不只是地面吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "需要，而且两者必须一起考虑。图案出问题最多的地方就是墙地交接处，因为稿子是平面画的，之后必须转折过角。我们会提供预裁好的转折片，分界线已经做在里面。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "带图案的泳池地面比素面贵多少？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "循环连续的大面与同材质素面大面造价基本相同。水位线饰带只对饰带所在面积增加约 50% 至 100% 的费用。单件构图 - 圆形拼花或壁画 - 每平方米造价是大面的四到十倍，且按单件计价，不按面积算。"
+      }
+    }
+  ]
+}
+</script>
+<style>
+/* ---- nav: keep desktop links on ONE line — tighter spacing everywhere, menu below 1120px ---- */
+.nav-links{flex-wrap:nowrap;gap:8px}
+.nav-links a{white-space:nowrap;font-size:12.5px}
+.nav-cta{padding:8px 11px}
+.nav-lang{padding:6px 8px!important;font-size:12px!important}
+.brand{flex:0 0 auto}
+.brand-name{font-size:15px;white-space:nowrap}
+@media(max-width:1290px){
+  .nav-links{gap:8px}
+  .nav-links a{font-size:12px}
+  .brand-name{font-size:14px}
+  .brand-name em{font-size:9.5px;letter-spacing:1px}
+}
+@media(max-width:1120px){
+  .nav-links{position:fixed;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:12px 24px 20px;display:none;border-bottom:1px solid rgba(255,255,255,.1)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:14px}
+  .nav-cta{margin-top:12px;text-align:center;padding:10px 20px}
+  .nav-lang{padding:6px 11px!important;font-size:13px!important}
+  .nav-toggle{display:block}
+  .brand-name{font-size:15.5px;white-space:normal}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="/zh/">
+      <span class="brand-mark"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="brand-name">Art Mosaic Factory<em>佛山宜瓷砖 · 手工镶嵌</em></span>
+    </a>
+    <button class="nav-toggle" aria-label="菜单">&#9776;</button>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/zh/gallery/">图库</a></li>
+        <li><a href="/zh/mosaic-murals/">艺术壁画</a></li>
+        <li><a href="/zh/mosaic-tile/">马赛克单砖</a></li>
+        <li><a href="/zh/marble-mosaic-catalog/">大理石马赛克</a></li>
+        <li><a href="/zh/ceramic-mosaic-catalog/">陶瓷马赛克</a></li>
+        <li><a href="/zh/glass-mosaic-catalog/">玻璃马赛克</a></li>
+        <li><a href="/zh/pool-design/">泳池设计</a></li>
+        <li><a href="/zh/how-handcut-mosaic-murals-are-made/">制作过程</a></li>
+        <li><a href="/zh/mosaic-mural-cost/">价格</a></li>
+        <li><a class="nav-cta" href="/zh/contact/">定制壁画</a></li>
+        <li><a class="nav-lang" href="/pool-patterns/" hreflang="en" lang="en">EN</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="面包屑导航"><a href="https://www.artmosaicfactory.com/zh/">首页</a><span>/</span><b>泳池图案</b></nav>
+    <h1>泳池马赛克拼花图案</h1>
+    <p class="lede">泳池图案是一种几何设计：它要被切割成成千上万颗 20&nbsp;mm 的马赛克颗粒，要围绕中心线做镜像，还要透过流动的水面被看到。以下是我们切割最多的几类图案，以及让它们成立的那些规则。</p>
+    <div class="hero-ctas"><a class="btn btn-gold" href="#quote">索取报价</a><a class="btn btn-ghost" href="/zh/gallery/">查看图库</a></div>
+  </div>
+</section>
+
+<section class="section"><div class="container prose">
+<h2>三种图案类型，三套完全不同的预算</h2>
+<p>在挑外观之前，先弄清你买的是三种结构类型中的哪一种，因为它们每平方米的成本相差一个数量级。</p>
+<table><thead><tr><th>类型</th><th>做法</th><th>相对成本</th><th>最适合</th></tr></thead><tbody><tr><td>重复铺面</td><td>一个单元图案只画一次，在网贴上双向重复</td><td>1&times;（基准）</td><td>整池底、大面积区域、泳道池</td></tr><tr><td>边框 / 水位线饰带</td><td>按固定饰带高度切割的横向重复图案，通常为 150&ndash;300&nbsp;mm</td><td>1.5&ndash;2&times;</td><td>水位线、台阶踏步前缘、界定泳池边界</td></tr><tr><td>单一构图</td><td>一次性切割的单个设计 &mdash; 圆形拼花、壁画、自由造型图案</td><td>4&ndash;10&times;</td><td>池底中心、水疗池、主题背景墙、深水区视觉焦点</td></tr></tbody></table>
+<p>最成功的泳池会同时用上这三种：一片便宜的重复铺面、一条为水面划出地平线的饰带，以及一处让视线落定的单一构图。看起来贵的泳池，钱通常花在排布上，而不是马赛克颗粒的数量上。</p>
+</div></section>
+<section class="section" style="background:var(--bg)"><div class="container"><div class="section-head"><div class="kicker">泳池图案库</div><h2>我们切割的图案</h2></div><div class="gal-grid"><figure class="gal-card"><img src="/images/pool/pp-01-dolphin-wave-strip.jpg" alt="Dolphin and wave pool mosaic repeat pattern strip" loading="lazy" width="212" height="693"><figcaption>海豚波浪重复</figcaption></figure>
+<figure class="gal-card"><img src="/images/pool/pp-02-flowing-current-spiral.jpg" alt="Flowing current spiral pool mosaic pattern in blues" loading="lazy" width="274" height="690"><figcaption>水流漩涡</figcaption></figure>
+<figure class="gal-card"><img src="/images/pool/pp-09-baroque-lotus-medallion.jpg" alt="Baroque lotus medallion pool mosaic pattern" loading="lazy" width="782" height="446"><figcaption>巴洛克莲花圆形拼花</figcaption></figure>
+<figure class="gal-card"><img src="/images/pool/pp-11-lotus-vine-border.jpg" alt="Lotus vine mosaic border pattern for a pool waterline" loading="lazy" width="1000" height="259"><figcaption>莲花藤蔓边框</figcaption></figure>
+<figure class="gal-card"><img src="/images/pool/pp-17-nautilus-shell-insert.jpg" alt="Nautilus shell mosaic insert for a pool floor" loading="lazy" width="178" height="178"><figcaption>鹦鹉螺壳嵌饰</figcaption></figure>
+<figure class="gal-card"><img src="/images/pool/pp-05-scalloped-organic.jpg" alt="Scalloped organic pool mosaic pattern panel" loading="lazy" width="223" height="698"><figcaption>扇贝状有机形</figcaption></figure></div></div></section>
+
+<section class="section"><div class="container prose">
+<h2>我们切割的图案类别</h2>
+<p><b>水流。</b> 如水流般流动的波浪饰带，看上去就是水中的动感。图案必须切得看不出重复 &mdash; 我们在波峰处接续，绝不在波坡中间接，否则站在池边就能发现接缝。最好用两到三种蓝色，配一处浅色点缀。</p>
+<p><b>螺旋与旋涡。</b> 深水区的一个螺旋就能成为视觉焦点，无需具象主题。螺旋必须按同心放线环铺贴；按方格网铺，扇贝状锯齿会很明显。</p>
+<p><b>卷草与藤蔓。</b> 经典之选：鸢尾花饰、莨苕卷草、莲花藤蔓。希腊和罗马的泳池用它们是有原因的 &mdash; 卷草从任何角度看都成立，所以从池子的哪一侧下水都一样。</p>
+<p><b>海洋主题。</b> 海豚、贝壳、鹦鹉螺、珊瑚、鱼群。辨识度最高，风险也最高：画坏的海豚比没有海豚更糟。切割前请索要打样图 &mdash; 我们默认都会提供。</p>
+<p><b>贝壳与扇形嵌饰。</b> 把 200&ndash;400&nbsp;mm 的单个图案按间距嵌入素色铺面，通常沿池底边缘或台阶布置。让素面泳池看起来有设计感的最省钱做法。</p>
+<p><b>几何铺面。</b> 风车纹、篮编纹、六角形、人字纹。在泳池里，价值在于方向感：带强轴线的几何铺面能让长池显得更长，这也是泳道池通常要选线性铺面、而不是有机形的原因。</p>
+</div></section>
+<section class="section"><div class="container prose">
+<h2>排布计算 &mdash; 决定效果对不对的那一部分</h2>
+<p>泳池的图案问题几乎从来不在图案本身，而在排布：</p>
+<ul><li><b>镜像，不要盲目重复。</b> 单一焦点构图应沿泳池长轴中心线镜像，这样泳池两侧看到的效果一致。图纸按镜像切割，并在网贴片上标注 L 和 R。</li><li><b>饰带高度由水位线决定。</b> 水位线饰带必须有足够高度，以便水位变动时仍能避开浮渣区。以设计水位为基准，上下各 300&nbsp;mm 是安全范围。</li><li><b>要完整图案，不要切碎的图案。</b> 从中心向外放线，让图案在边缘处以完整单元收尾，剩余量在周边缝或围边里消化。</li><li><b>坡度会打断图案。</b> 墙面与池底的交接处、以及深水坑（深水区斜坡）处，图案必须留一条刻意的断开线 &mdash; 用饰带或接缝。试图跨越斜坡延续的图案，看起来总是错的。</li><li><b>泳道线也是图案。</b> 带竞速泳道的泳道池，把图案放在泳道之间，泳道线保持深色纯色，否则游泳者看不清线。</li></ul>
+<div class="callout"><p><b>请把标注了水位的泳池图纸发给我们。</b> 最重要的两个数字：水位线高度和深水坑处的深度。没有它们，图案只是一份设计；有了它们，图案才是一张加工图。</p></div>
+</div></section>
+<section class="section"><div class="container prose">
+<h2>水中的颜色 &mdash; 实际会发生什么</h2>
+<p>水最先吸收红光。5&nbsp;cm 深的暖赭色池底，在 2&nbsp;m 水深处看起来会偏灰绿。这不是避开暖色的理由，而是要去测试它们的理由：</p>
+<ul><li><b>蓝与绿</b> 在深处依然成立，并更显通透 &mdash; 标准泳池配色之所以存在，就是因为它们管用。</li><li><b>白色与米白</b> 是让泳池显得更大、更洁净的最保险选择，而且比任何饱和色都更能掩盖水位线沉积。</li><li><b>红、橙、金</b> 在深处会变暗沉。用在浅水区、台阶和围边，那里只透过几厘米的水。</li><li><b>黑色</b> 用于无边泳池非常出彩，但对每条接缝和每一点杂物都毫不宽容。必须配同色环氧填缝，并且基层必须真正平整。</li></ul>
+<p>任何拿不准的颜色，我们都可以切成 300&nbsp;&times;&nbsp;300&nbsp;mm 的样品，你可以直接丢进水桶里看。这个测试救过的泳池，比任何效果图都多。</p>
+</div></section>
+<section class="section"><div class="container prose">
+<h2>图案如何变成一张发货订单</h2>
+<ol><li>你发来泳池图纸、水位线，以及一张参考图或一段文字描述。</li><li>我们返回 1:20 的比例打样图，标出重复单元，并为网贴片排版编号。</li><li>你标注修改。这一轮通常两遍定稿，免费。</li><li>我们按最终颜色切一块 300&nbsp;&times;&nbsp;300&nbsp;mm 的确认样板供你批准。</li><li>生产 3&ndash;9 周，取决于手工镶嵌量。</li><li>网贴片按铺贴顺序装箱，随附放线图，你的铺贴师傅按我们切割的顺序铺池。</li></ol>
+</div></section>
+<section class="section" style="background:var(--bg)"><div class="container"><div class="section-head"><div class="kicker">相关阅读</div><h2>下一页</h2></div><div class="rel-links"><a href="/zh/pool-tiles/">泳池马赛克<span>泳池哪个区域用哪种砖</span></a>
+<a href="/zh/pool-design/">泳池设计<span>泳池马赛克图案与创意</span></a>
+<a href="/zh/pool-ideas/">泳池创意<span>来自真实项目的十二个创意</span></a>
+<a href="/zh/mosaic-medallion/">马赛克圆形拼花<span>泳池围边的地面圆形拼花</span></a></div></div></section>
+
+<section class="cta" id="quote">
+  <div class="cta-bg"></div>
+  <div class="cta-inner container">
+    <h2>定制您的马赛克艺术墙</h2>
+    <p>把您的图案和墙面尺寸发给我们 &mdash; 24 小时内即可获得免费的定制马赛克设计方案与报价。</p>
+    <form class="quote-form" id="quoteForm">
+      <div class="f-row">
+        <input type="text" name="name" placeholder="姓名 *" required>
+        <input type="email" name="email" placeholder="邮箱 *" required>
+      </div>
+      <div class="f-row">
+        <input type="text" name="country" placeholder="国家 / 地区">
+        <input type="text" name="wall" placeholder="墙面尺寸（例如 3m x 2.4m）">
+      </div>
+      <textarea name="message" rows="4" placeholder="描述您的图案 &mdash; 题材、风格、材料、颜色偏好..."></textarea>
+      <div class="f-actions">
+        <button type="submit" class="btn btn-gold">发送询价</button>
+        <a class="btn btn-wa" href="https://wa.me/8613827780690?text=Hello%20Art%20Mosaic%20Factory%2C%20I%27d%20like%20to%20commission%20a%20handcut%20mosaic%20mural." target="_blank" rel="noopener">WhatsApp +86 138 2778 0690</a>
+      </div>
+      <div class="f-ok" id="fOk">&#9989; 询价已发送！我们将在 24 小时内回复。</div>
+      <div class="f-err" id="fErr">&#9888;&#65039; 提交失败 &mdash; 已为您打开邮件应用并预填好询价内容。直接点发送即可，或用 WhatsApp 与我们联系。</div>
+      <p class="f-note">提交后，您的询价会直接进入我们的邮箱 &mdash; 也可以用 WhatsApp 即时沟通。</p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid footer-grid-4">
+      <div>
+        <a class="brand" href="/zh/">
+          <span class="brand-mark"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="brand-name">Art Mosaic Factory<em>佛山宜瓷砖 · 马赛克</em></span>
+        </a>
+        <p style="margin-top:14px">14 年以上马赛克研发与生产经验。手工镶嵌艺术壁画、定制马赛克艺术墙、主题背景墙、泳池马赛克及工程壁画，服务全球项目。</p>
+      </div>
+      <div>
+        <h4>定制项目</h4>
+        <ul>
+          <li><a href="/zh/handcut-mosaic-murals/">手工镶嵌艺术壁画</a></li>
+          <li><a href="/zh/custom-mosaic-wall-art/">定制马赛克艺术墙</a></li>
+          <li><a href="/zh/mosaic-from-photo/">照片定制马赛克</a></li>
+          <li><a href="/zh/mosaic-feature-wall/">马赛克主题背景墙</a></li>
+          <li><a href="/zh/mosaic-backsplash/">马赛克厨房防溅墙</a></li>
+          <li><a href="/zh/mosaic-bathroom-wall/">浴室马赛克</a></li>
+          <li><a href="/zh/hotel-mosaic-art/">酒店与餐饮空间</a></li>
+          <li><a href="/zh/pool-design/">泳池设计</a></li>
+          <li><a href="/zh/pool-mosaic-tiles/">泳池马赛克</a></li>
+          <li><a href="/zh/mosaic-mural-manufacturer/">工厂与批发</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解更多</h4>
+        <ul>
+          <li><a href="/zh/how-handcut-mosaic-murals-are-made/">制作过程</a></li>
+          <li><a href="/zh/mosaic-mural-cost/">壁画价格</a></li>
+          <li><a href="/zh/mosaic-installation-guide/">安装指南</a></li>
+          <li><a href="/zh/faq/">常见问题</a></li>
+          <li><a href="/zh/gallery/">完整图库</a></li>
+          <li><a href="/zh/about/">关于工厂</a></li>
+          <li><a href="/zh/contact/">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>Foshan E-Tile Building Material Co., Ltd.</li>
+          <li>中国 广东省 佛山市</li>
+          <li><a href="mailto:tinafs618@gmail.com">tinafs618@gmail.com</a></li>
+          <li><a href="https://wa.me/8613827780690" target="_blank" rel="noopener">WhatsApp: +86 138 2778 0690</a></li>
+          <li><a href="/zh/contact/">索取报价 →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,.1);padding:26px 0 4px;margin-bottom:26px">
+    <div style="display:flex;flex-wrap:wrap;gap:10px 20px;font-size:12.5px;align-items:baseline"><span style="color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:1.2px;font-size:11px">按材质</span><a href="/zh/glass-mosaic/">玻璃马赛克</a><a href="/zh/marble-mosaic/">大理石马赛克</a><a href="/zh/stone-mosaic/">天然石马赛克</a><a href="/zh/ceramic-mosaic/">陶瓷与瓷质</a><a href="/zh/smalti-mosaic/">斯马尔蒂玻璃马赛克</a><a href="/zh/recycled-glass-mosaic/">再生玻璃马赛克</a><a href="/zh/shell-mosaic/">贝壳马赛克</a><a href="/zh/metal-mosaic/">金属马赛克</a></div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px 20px;font-size:12.5px;align-items:baseline"><span style="color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:1.2px;font-size:11px">按形状</span><a href="/zh/mosaic-medallion/">圆形拼花</a><a href="/zh/mosaic-panel/">拼板</a><a href="/zh/hexagon-mosaic/">六角形</a><a href="/zh/kitkat-mosaic/">条形马赛克</a><a href="/zh/penny-round-mosaic/">圆珠马赛克</a><a href="/zh/3d-mosaic-tile/">立体马赛克</a><a href="/zh/mosaic-floor/">地面马赛克</a><a href="/zh/spa-mosaic/">水疗空间</a><a href="/zh/villa-mosaic-wall/">别墅墙面</a><a href="/zh/mosaic-art/">马赛克艺术</a></div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px 20px;font-size:12.5px;align-items:baseline"><span style="color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:1.2px;font-size:11px">泳池与水景</span><a href="/zh/pool-tiles/">泳池砖</a><a href="/zh/pool-mosaic-tiles/">泳池马赛克</a><a href="/zh/pool-patterns/">泳池图案</a><a href="/zh/pool-design/">泳池设计</a><a href="/zh/pool-ideas/">泳池创意</a><a href="/zh/pool-renovation/">泳池翻新</a><a href="/zh/pool-mosaic-tiles/">泳池马赛克拼花</a></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12.5px;padding-bottom:26px;color:rgba(255,255,255,.6)">
+      <span>&copy; 2026 Foshan E-Tile Building Material Co., Ltd. &middot; Art Mosaic Factory &middot; 手工镶嵌艺术壁画 &middot;</span>
+      <a href="/sitemap.xml">网站地图</a>
+    </div>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox"><img id="lightboxImg" src="" alt="放大查看"></div>
+<script>
+document.querySelector('.nav-toggle').addEventListener('click', function(){
+  document.getElementById('navLinks').classList.toggle('open');
+});
+document.querySelectorAll('#navLinks a').forEach(function(a){
+  a.addEventListener('click', function(){ document.getElementById('navLinks').classList.remove('open'); });
+});
+function openLightbox(src){
+  document.getElementById('lightboxImg').src = src;
+  document.getElementById('lightbox').classList.add('open');
+}
+document.querySelectorAll('.gal-card, .proj-card').forEach(function(card){
+  card.addEventListener('click', function(){
+    var im = card.querySelector('img');
+    if (im) openLightbox(im.src);
+  });
+});
+var lb = document.getElementById('lightbox');
+lb.addEventListener('click', function(){ this.classList.remove('open'); });
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape'){ lb.classList.remove('open'); }
+});
+var qf = document.getElementById('quoteForm');
+if (qf) qf.addEventListener('submit', function(e){
+  e.preventDefault();
+  var f = this;
+  var ok = document.getElementById('fOk');
+  var err = document.getElementById('fErr');
+  ok.style.display = 'none'; err.style.display = 'none';
+  var data = {
+    name: f.name.value.trim(),
+    email: f.email.value.trim(),
+    country: f.country.value.trim(),
+    wall: f.wall.value.trim(),
+    message: f.message.value.trim()
+  };
+  var fd = new FormData();
+  Object.keys(data).forEach(function(k){ fd.append(k, data[k]); });
+  fd.append('_subject', '手工镶嵌壁画询价 - ' + (data.name || '新询盘'));
+  fd.append('_captcha', 'false');
+  fetch('https://formsubmit.co/ajax/tinafs618@gmail.com', { method: 'POST', body: fd })
+    .then(function(r){ return r.json(); })
+    .then(function(j){
+      if (j.success) { ok.style.display = 'block'; f.reset(); }
+      else { mailtoFallback(data); err.style.display = 'block'; }
+    })
+    .catch(function(){ mailtoFallback(data); err.style.display = 'block'; });
+});
+function mailtoFallback(data){
+  var subject = encodeURIComponent('手工镶嵌壁画询价 - ' + (data.name || '新询盘'));
+  var body = encodeURIComponent(
+    'Name: ' + data.name + '\n' + 'Email: ' + data.email + '\n' +
+    'Country: ' + data.country + '\n' + '墙面尺寸：' + data.wall + '\n' +
+    '图案需求：\n' + data.message
+  );
+  window.location.href = 'mailto:tinafs618@gmail.com?subject=' + subject + '&body=' + body;
+}
+</script>
+

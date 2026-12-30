@@ -109,6 +109,16 @@ def swap_chrome(h, slug):
     return h[:i] + C.footer_html() + h[j:]
 
 
+def _load_ui():
+    try:
+        return json.load(io.open(os.path.join(TR_DIR, "_ui.json"), encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+
+UI_MAP = _load_ui()
+
+
 def apply_text(h, text):
     applied, missed = 0, []
     for en, zh in text.items():
@@ -202,6 +212,13 @@ LD_MAP = {
 }
 
 
+# extra JSON-LD-only translations collected in tools/zh_tr/_ld.json
+try:
+    LD_MAP.update(json.load(io.open(os.path.join(TR_DIR, "_ld.json"), encoding="utf-8")))
+except FileNotFoundError:
+    pass
+
+
 def fix_jsonld(h, zh, slug):
     """Translate every string in the JSON-LD blocks and report leftovers."""
     T, D, txt = zh["title"], zh["desc"], zh["text"]
@@ -213,9 +230,11 @@ def fix_jsonld(h, zh, slug):
         if s in LD_MAP:
             return LD_MAP[s]
         for pat, rep in NAME_RULES:
-            m = re.match(pat, s)
-            if m:
-                return re.sub(pat, rep, s)
+            # only short catalogue-style labels ("Glass mosaic A06S"), never sentences
+            if len(s) <= 42 and "." not in s and "," not in s:
+                m = re.match(pat, s)
+                if m:
+                    return re.sub(pat, rep, s)
         if s.startswith(DOMAIN):
             return s
         return s
@@ -279,14 +298,14 @@ def apply_js(h):
 def build(slug):
     src = os.path.join(SITE, slug, "index.html")
     h = io.open(src, encoding="utf-8").read().replace("\r\n", "\n")
-    zh = json.load(io.open(os.path.join(TR_DIR, "%s.json" % slug), encoding="utf-8"))
+    zh = json.load(io.open(os.path.join(TR_DIR, "%s.json" % slug.replace("/", "__")), encoding="utf-8"))
     # drop any pre-existing alternate hreflang block so we never duplicate
     h = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', "", h)
     h = rewrite_head(h, slug, zh)
     h = swap_chrome(h, slug)
     h = apply_attrs(h)
     h = apply_js(h)
-    h, applied, missed = apply_text(h, zh["text"])
+    h, applied, missed = apply_text(h, dict(UI_MAP, **zh["text"]))
     h = rewrite_urls(h, slug)
     h, ld_left = fix_jsonld(h, zh, slug)
 

@@ -15,13 +15,18 @@ SITE = r"G:/handcut-landing"
 DOMAIN = "https://www.artmosaicfactory.com"
 
 ZH_DIR = os.path.join(SITE, "zh")
-ZH_SLUGS = {d for d in os.listdir(ZH_DIR)
-            if os.path.isdir(os.path.join(ZH_DIR, d)) and
-            os.path.exists(os.path.join(ZH_DIR, d, "index.html"))}
+def _walk_pages(base, skip=()):
+    out = []
+    for root, dirs, files in os.walk(base):
+        if "index.html" in files:
+            rel = os.path.relpath(root, base).replace("\\", "/")
+            if rel != "." and not any(rel == s or rel.startswith(s + "/") for s in skip):
+                out.append(rel)
+    return sorted(out)
 
-EN_SLUGS = sorted(d for d in os.listdir(SITE)
-                  if os.path.isdir(os.path.join(SITE, d)) and
-                  os.path.exists(os.path.join(SITE, d, "index.html")) and d != "zh")
+
+ZH_SLUGS = set(_walk_pages(ZH_DIR))
+EN_SLUGS = _walk_pages(SITE, skip=("zh", "tools", "images", "videos", "reports"))
 
 FOOT_LABELS = [
     ("Mosaic by material", "按材质"),
@@ -45,9 +50,9 @@ FOOT_LINKS = {
 
 
 def zh_href(href):
-    m = re.match(r"^/([a-z0-9\-]+)/$", href)
-    if m and m.group(1) in ZH_SLUGS:
-        return "/zh/" + m.group(1) + "/"
+    m = re.match(r"^/((?:[a-z0-9\-]+/)+)$", href)
+    if m and m.group(1).rstrip("/") in ZH_SLUGS:
+        return "/zh/" + m.group(1)
     return href
 
 
