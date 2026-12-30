@@ -250,6 +250,10 @@ def fix_jsonld(html):
 def main():
     html = io.open(EN, encoding="utf-8").read().replace("\r\n", "\n")
 
+    # the EN page may already carry an alternate-hreflang block (added by zh_link_fix.py);
+    # drop it so this page writes its own (avoid duplicates on rebuild)
+    html = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', '', html)
+
     for old, new in REPL:
         assert old in html, "missing: " + old[:80]
         html = html.replace(old, new)
